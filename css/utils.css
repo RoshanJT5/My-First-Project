@@ -1,0 +1,39 @@
+.flex-all-center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.searchbtn{
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: white;
+    background-color: #2874f0;
+    cursor: pointer;
+    /* margin: auto -423px auto 360px; */
+}
+.searchbtn:hover{
+    font-weight: bold;
+}
+
+.line{
+    width: 100%;
+    border-top: 8px solid rgba(213, 207, 207, 0.617);
+    margin-top: -4px;
+}
+
+.loginbtn{
+    margin: 5px 65px;
+    align-self: center;
+    background-color: white;
+    color: #2874f0;
+    height: 38px;
+    width: 96px;
+    font-family: "Roboto Slab", serif;
+}
+
+.loginbtn:hover{
+    height: 40px;
+    width: 100px;
+    font-weight: bold;
+}

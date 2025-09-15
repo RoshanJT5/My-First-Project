@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+:root {
+    --main-bg-color: #232f3e;
+  }
+  
+header{
+    background-color: #2874f0;
+    /* border: 2px solid red; */
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    padding: 9px 28px;
+    position: sticky;
+}
+
+nav{
+    display: flex;
+}
+
+.logo{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    /* width: 160px; */
+}
+.logo img{
+    display: flex;
+    width: auto;
+    height: 30px;
+    padding: 10px;
+}
+
+nav ul{
+    height: 7vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+nav ul li{
+    list-style: none;
+    padding: 0 25px;
+}
+
+nav ul li a{
+    color: rgba(255, 255, 255, 0.764);
+    text-decoration: none;
+}
+
+nav ul li a:hover{
+   font-weight: bold ;
+   color: white;
+}
+
+.search{
+    display: flex;
+    align-items: center;
+}
+
+.search input{
+    width: 33vw;
+    height: 4vh;   
+    border-radius: 2px;
+    border: 2px solid;
+    margin: auto 20px auto auto;
+    padding: 0 12px;
+}
+
+.container{
+    min-height: calc(100vh - 7vh - 12vh);
+}
+
+.prodtype{
+    display: flex;
+    gap: 90px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img1:hover {
+    font-weight: bold; /* Text becomes bold on hover */
+    
+    .prodimg {
+        height: 70px; /* Image grows on hover */
+        width: auto;  /* Maintain aspect ratio */
+    }
+}
+
+.mainimg{
+    overflow: hidden;
+}
+
+.plane{
+    width: 1519px;
+}
+
+.panel1{
+    display: flex;
+    gap: 90px;
+    justify-content: flex-end;
+    padding: 50px;
+}
+
+.panel2{
+    display: flex;
+    gap: 80px;
+    justify-content: flex-end;
+    padding: 50px;
+}
+
+.panel3{
+    display: flex;
+    gap: 100px;
+    justify-content: flex-end;
+    padding: 50px;
+}
+
+.panel4{
+    display: flex;
+    gap: 100px;
+    justify-content: flex-end;
+    padding: 50px 5px;
+}
+.sportscontainer{
+    display: flex;
+    height: 250px;
+    width: auto;
+    flex-direction: column;
+    justify-content: center;
+    align-self:center;
+}
+
+.sports{
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    font-size: 30px;
+    text-align: center;
+    align-self: center;
+    margin-bottom: 20px;
+}
+
+.view{
+    align-self: center;
+    background-color: #2874f0;
+    color: white;
+    height: 38px;
+    width: 96px;
+    font-family: "Roboto Slab", serif;
+}
+
+.view:hover{
+    font-weight: bold;
+    height: 45px;
+    width: 103px;
+}
+
+.panel4 .sportscontainer{
+    padding-left: 33px;
+}
+
+.itemdescription{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10px;
+    font-size: 25px;
+}
+
+.buy{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 15px;
+    font-size: 20px;
+    color: #388e3c;
+}
+
+.buy:hover {
+    font-weight: bold;
+}
+
+.img2:hover .wearing{
+    transform: scale(1.05, 1.05)
+}
+
+.img2:hover .itemdescription{
+    font-weight: bolder;
+}
+
+footer{
+    height: 12vh;
+    background-color: var(--main-bg-color);
+    color: white;
+    font-family: "Roboto Slab", serif;
+    font-optical-sizing: auto;
+    
+}
